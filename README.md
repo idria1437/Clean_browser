@@ -2,10 +2,10 @@
 
 <p align="center">
   <a href="https://github.com/idria1437/Clean_browser/releases/latest">
-    <img alt="최신 APK 내려받기" src="https://img.shields.io/badge/APK_v1.6.14-내려받기-2ea44f?style=for-the-badge&logo=android&logoColor=white">
+    <img alt="최신 APK 내려받기" src="https://img.shields.io/badge/APK_v1.6.15-내려받기-2ea44f?style=for-the-badge&logo=android&logoColor=white">
   </a>
   <img alt="Android 10 이상" src="https://img.shields.io/badge/Android-10_이상-3ddc84?style=for-the-badge&logo=android&logoColor=white">
-  <img alt="버전" src="https://img.shields.io/badge/version-v1.6.14-4fe3e8?style=for-the-badge">
+  <img alt="버전" src="https://img.shields.io/badge/version-v1.6.15-4fe3e8?style=for-the-badge">
 </p>
 
 **광고와 추적을 걷어 낸 안드로이드 브라우저 앱**입니다.
@@ -34,6 +34,7 @@
 | **동영상 전체화면 (v1.6.12·v1.6.13)** | 웹페이지 동영상의 전체화면(`화면 꽉 채우기`)을 화면 전체를 덮는 검은 오버레이에 올리고 상태바·내비게이션 바를 숨깁니다. 전체화면에서 뒤로 가기는 전체화면만 먼저 닫습니다. 오른쪽 위에 반투명 `⟳ 가로화면`·`⟳ 세로화면` 버튼이 3.5초 동안 떴다 사라지고 화면을 터치하면 다시 나타나며, 누르면 바로 방향을 전환하고 전체화면을 나가면 원래 방향으로 되돌립니다. 버튼은 동작을 가로채지 않아 동영상 터치·컨트롤이 그대로 동작합니다. |
 | **시트 하단 여백 (v1.6.12)** | 탭·북마크·설정 시트 내용물이 시스템 내비게이션 바 높이만큼(`navigationBarsPadding()`) 위로 뜨고 아래에 24dp 여유를 두어, 마지막 탭이 내비게이션 바에 걸려 잘리지 않습니다. |
 | **지도 앱·카카오톡 열기 (v1.6.14)** | 웹페이지의 지도 앱 스킴(`nmap://`·`kakaomap://`·`daummaps://`·`tmap://`·`geo:`)과 카카오톡 스킴(`kakaotalk://`·`kakaolink://`), 그리고 지도 앱 4개(`com.nhn.android.apps.map`·`net.daum.android.map`·`com.google.android.apps.maps`·`com.skt.tmap.ku`)·카카오톡(`com.kakao.talk`)을 가리키는 `intent://` 주소를 해당 외부 앱으로 엽니다. 쿠팡·광고처럼 다른 앱을 부르는 스킴은 예전처럼 막습니다. `<queries>`에 지도 앱과 카카오톡 패키지를 밝혀 안드로이드 11+ 패키지 조회 제한을 풉니다. |
+| **네이버지도 좌표 링크 열기 (v1.6.15)** | 텔레그램 등에서 받은 `https://map.naver.com/p/search/{lat},{lng}`·`https://m.map.naver.com/p/search/{lat},{lng}` 링크(끝 슬래시·`?c=…` 쿼리 포함)를 누르면 네이버 모바일 웹을 거치지 않고 바로 네이버지도 앱을 `nmap://place?lat={lat}&lng={lng}&name=%EC%A7%80%EC%A0%95%20%EC%9C%84%EC%B9%98&appname=com.pickle.cleanbrowser` 로 열어 지도에 핀을 찍습니다. 텔레그램에서 링크로 처음 앱을 열 때(`open`·`newTab`)와 웹뷰 안 이동(`shouldOverrideUrlLoading`) 양쪽에서 감지하고, 위도 -90~90·경도 -180~180 의 유효한 숫자 쌍일 때만 바꿉니다. `/p/search/강남역` 같은 장소 이름 검색은 예전처럼 웹페이지로 열고, 네이버지도 앱(`com.nhn.android.apps.map`)이 없으면 웹페이지로 엽니다. |
 | **긴 화면 정리** | 웹페이지를 볼 때 상단 주소·차단 바를 감추고, 아래에는 뒤로·앞으로·새로고침·홈·북마크·설정 아이콘만 둡니다. |
 | **편의 기능** | 여러 탭, 주소·검색 통합 입력(네이버/구글), 북마크, 홈 화면 바로가기, 이미지·동영상 길게 눌러 저장, 밝은/어두운 테마. |
 
@@ -41,23 +42,23 @@
 
 [**최신 릴리스 내려받기 →**](https://github.com/idria1437/Clean_browser/releases/latest)
 
-현재 버전 파일 이름은 **`CleanBrowser_1.6.14.apk`** 입니다.
+현재 버전 파일 이름은 **`CleanBrowser_1.6.15.apk`** 입니다.
 
-1. 위 링크에서 `CleanBrowser_1.6.14.apk`를 폰이나 태블릿으로 내려받습니다.
+1. 위 링크에서 `CleanBrowser_1.6.15.apk`를 폰이나 태블릿으로 내려받습니다.
 2. 내려받은 파일을 열어 설치합니다.
 3. 처음 한 번은 시스템 설정에서 **`출처를 알 수 없는 앱 허용`**(이 파일을 연 앱의 '알 수 없는 앱 설치' 권한)을 물어볼 수 있습니다. 허용을 켜고 다시 설치를 누르면 됩니다.
 4. 설치가 끝나면 앱을 열고 주소를 입력해 바로 사용합니다.
 
 > 서명이 같은 빌드라서 새 버전은 이전 앱을 지우지 않고 **덮어 설치**하면 됩니다.
 
-## 📝 최근 변경 사항 (v1.6.14)
+## 📝 최근 변경 사항 (v1.6.15)
 
-- **v1.6.14 · 지도 앱·카카오톡으로 열기.** 웹페이지가 부르는 지도 앱 스킴(`nmap://`·`kakaomap://`·`daummaps://`·`tmap://`·`geo:`)과 카카오톡 스킴(`kakaotalk://`·`kakaolink://`)을 해당 외부 앱으로 엽니다. `intent://` 주소도 지도 앱 4개(`com.nhn.android.apps.map`·`net.daum.android.map`·`com.google.android.apps.maps`·`com.skt.tmap.ku`)나 카카오톡(`com.kakao.talk`)을 가리키거나 안쪽 스킴(`scheme=`)이 위 목록일 때만 외부 앱으로 보냅니다.
-- **v1.6.14 · 나머지 앱 스킴은 그대로 차단.** 쿠팡·광고처럼 다른 앱을 부르는 스킴은 예전처럼 열지 않습니다.
-- **v1.6.14 · 안드로이드 11+ 패키지 조회 제한 해제.** `AndroidManifest.xml`의 `<queries>`에 지도 앱 4개와 카카오톡 패키지를 밝혀 설치 여부를 확인하고 해당 앱으로 열 수 있습니다.
-- **단위 테스트 785개 통과.** v1.6.13의 781개에서 785개로 늘었습니다. 지도 앱·카카오톡 스킴과 `intent://` 허용, 나머지 스킴 차단을 `ExternalMapPolicyTest`로 확인했습니다.
-- **그대로 두는 것.** 광고 차단 목록·사이트별 화면 정리(이토랜드 목록·네이버 모바일 홈 `#HOME_AD`)·`X-Requested-With` 덮어쓰기·네이버앱에서 열기·로그인 저장·다운로드·탭 기능은 v1.6.13과 같습니다.
-- **기존 서명 키 유지.** v1.6.13과 같은 서명 키(SHA-256 `97bc1e3a…9d63`)라 덮어 설치하면 북마크·저장된 로그인이 그대로 유지됩니다.
+- **v1.6.15 · 네이버지도 좌표 링크를 지도 앱 핀으로 바로 열기.** `https://map.naver.com/p/search/37.260066,127.472484` 처럼 검색 주소 뒤에 위도,경도가 붙은 링크를 누르면 네이버 모바일 웹이 `nmap://search?query=…` 로 넘기며 네이버지도 앱에 "검색 결과가 없습니다"가 뜨던 문제를 고쳤습니다. 이제 웹페이지를 거치지 않고 `nmap://place?lat={lat}&lng={lng}&name=%EC%A7%80%EC%A0%95%20%EC%9C%84%EC%B9%98&appname=com.pickle.cleanbrowser` 로 네이버지도 앱을 열어 지도에 핀을 찍습니다.
+- **v1.6.15 · 처음 열 때와 웹뷰 이동 양쪽에서 감지.** 텔레그램 등에서 링크를 눌러 앱이 처음 열릴 때는 `shouldOverrideUrlLoading` 을 거치지 않고 `BrowserEngine.open`·`newTab` 으로 URL 이 들어오므로 두 경로 모두에서 감지합니다. `map.naver.com`·`m.map.naver.com` 의 `/p/search/{lat},{lng}`(끝 슬래시·`?c=…` 쿼리·`%2C` 포함)만 바꾸고, 위도 -90~90·경도 -180~180 의 유효한 숫자 쌍이 아니면(예: `/p/search/강남역`) 예전처럼 웹페이지로 엽니다.
+- **v1.6.15 · 네이버지도 앱이 있을 때만.** `com.nhn.android.apps.map` 이 설치돼 있을 때만 지도 앱으로 열고, 없거나 열지 못하면 기존처럼 웹페이지로 엽니다.
+- **단위 테스트 796개 통과.** v1.6.14의 785개에서 796개로 늘었습니다. 좌표 링크 변환·거부 규칙(`ExternalMapPolicyTest`)과 두 경로 배선(`NaverMapPlaceSourceTest`)을 확인했습니다.
+- **그대로 두는 것.** 광고 차단·사이트별 화면 정리·지도 앱·카카오톡 스킴 허용·`X-Requested-With` 덮어쓰기·네이버앱에서 열기·로그인 저장·다운로드·탭 기능은 v1.6.14와 같습니다.
+- **기존 서명 키 유지.** v1.6.14와 같은 서명 키(SHA-256 `97bc1e3a…9d63`)라 덮어 설치하면 북마크·저장된 로그인이 그대로 유지됩니다.
 
 ## 🔒 개인정보
 
@@ -77,4 +78,5 @@
 - 동영상 전체화면은 웹사이트가 웹뷰 전체화면 요청(`onShowCustomView`)을 보낼 때 동작하고, 전체화면을 나가면 화면 방향은 기기의 자동 회전 설정을 따릅니다.
 - SPA 핀치 줌 유지와 동영상 전체화면 방향 전환은 WebView·Activity 동작이라 단위 테스트와 가짜 DOM 하네스로 규칙·연결만 확인했습니다. 실기기(폰·뮤패드 K8)에서의 최종 확인이 필요합니다.
 - 지도 앱·카카오톡 열기는 페이지가 그 스킴을 부를 때만 동작하고, 해당 앱이 설치돼 있지 않으면 열리지 않습니다. 실기기에서 지도 앱·카카오톡이 그 주소를 정상적으로 여는지는 설치된 앱과 함께 확인이 필요합니다.
+- 네이버지도 좌표 링크 열기(`nmap://place`)는 링크에서 뽑은 위도·경도 숫자 쌍을 네이버지도 앱에 핀으로 넘기는 방식입니다. 네이버지도 앱이 설치돼 있지 않으면 일반 웹페이지로 열리고, 실기기(폰·뮤패드 K8)에서 핀이 정확히 찍히는지는 설치된 앱과 함께 확인이 필요합니다.
 - Android 10(API 29) 이상에서 동작합니다.
